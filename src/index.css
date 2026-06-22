@@ -1,18 +1,21 @@
 @import "tailwindcss";
 
-.todolist-container {
+.mycontainer {
     width:80%;
     margin: 0 auto;
     padding-top: 30px;
+    padding-bottom: 100px;
   
 }
 
 body{
     direction: rtl;
+    background-color: black;
+ 
 }
 
 * {
-
+   
   font-family: vazir;
  
 
